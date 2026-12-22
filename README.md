@@ -7,4 +7,4 @@ Learning Git on macOS.
 
 ## Table of Contents
 1. [Random Notes](./NOTES.md)
-2. [Internet Module](./Internet\ Mechanics\ Learning\ Module.md)
+2. [Internet Module](./Internet%20Mechanics%20Learning%20Module.md)
