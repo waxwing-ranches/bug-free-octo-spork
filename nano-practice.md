@@ -14,10 +14,6 @@ this is the text that will remain in Subheader 2
 
 Another line that will be moved to subheader 3
 
-## Using marks to move multiple lines
-
-Stop copying here; remain in this section
-
 ## Destination
 ANother line
 ANother line
